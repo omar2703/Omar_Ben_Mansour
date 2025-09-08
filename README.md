@@ -18,7 +18,11 @@ I’m driven by curiosity and problem-solving, with hands-on experience in:
 ---
 
 ## 📂 Featured Projects  
-- 🔎 **TawaCheck – Due Diligence AI**: Intelligent crypto compliance analyzer (Python, LLMs, FAISS, MongoDB, Streamlit/Dash)
+
+- 🔎 [Due Diligence](https://github.com/eya-sheikhrouhou/Due_Diligence) – AI-powered platform for due diligence and crypto compliance  
+- 🌐 [EduCasa Web](https://github.com/Achref06/pidev_EduCasa_web) – Web platform for managing education housing  
+- 💻 [EduCasa Java](https://github.com/Achref06/pidev_EduCasa_java) – Java backend for EduCasa system  
+- 🏢 [Smart Coworking Space](https://github.com/Mohamedmarnissi26/Smart_Coworkingspace_2A24) – Platform for coworking space management  
 
 ---
 
